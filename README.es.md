@@ -146,3 +146,67 @@ definitiva de PROJECT EDEN.
 Cumple sus instrucciones de manera implacable.
 
 **Objetivo:** Cero errores. Cero excepciones.
+
+---
+
+## 🕹️ Mecánicas de juego
+
+UNPATCHED combina las plataformas 2D tradicionales con puzles
+ambientales inspirados en la programación y el desarrollo
+de software.
+
+Las siguientes mecánicas están previstas para el prototipo inicial.
+
+### Copiar y pegar
+
+NULL puede duplicar determinados objetos y colocarlos en
+otras partes del escenario.
+
+Construye puentes, alcanza plataformas inaccesibles y descubre
+formas alternativas de superar obstáculos.
+
+### Gestión de memoria
+
+Cada objeto duplicado consume memoria RAM virtual.
+
+Inicialmente, NULL solo puede mantener una copia activa
+simultáneamente. El jugador deberá recuperar y reutilizar
+la memoria disponible para avanzar por cada nivel.
+
+### Entorno dinámico
+
+El desarrollador puede modificar el mundo durante la partida.
+
+Las plataformas pueden desaparecer, los objetos pueden eliminarse
+y algunos elementos de la interfaz pueden volverse interactivos.
+
+### Actualizaciones de software
+
+Cada capítulo representa una nueva versión de PROJECT EDEN,
+introduciendo nuevas mecánicas, cambios en el entorno y amenazas.
+
+### Supervivencia
+
+Evita ser eliminado, supera las herramientas de depuración
+y alcanza el objetivo final antes de que el sistema complete
+su proceso de limpieza.
+
+Caer al vacío o ser eliminado reinicia la sala actual.
+El jugador dispone de intentos ilimitados.
+
+## ⌨️ Controles
+
+| Tecla                 | Acción                                   |
+| --------------------- | ---------------------------------------- |
+| `A` / `D` o `←` / `→` | Desplazarse                              |
+| `Espacio`             | Saltar                                   |
+| `C`                   | Copiar el objeto válido más cercano      |
+| `Flechas`             | Posicionar el objeto copiado             |
+| `V`                   | Confirmar la colocación                  |
+| `X`                   | Eliminar la copia activa y recuperar RAM |
+| `R`                   | Reiniciar la sala actual                 |
+| `Esc`                 | Pausar o cancelar la colocación          |
+| `Enter`               | Empezar, reintentar o reiniciar el juego |
+
+> Los controles se encuentran en fase de diseño y podrían
+> cambiar durante el desarrollo.

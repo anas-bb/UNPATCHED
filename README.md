@@ -122,7 +122,7 @@ the game editor makes it unlike anything Nacho has programmed.
 
 ### Nacho Vidal — The Developer
 
-A 18-year-old web development student struggling to finish
+An 18-year-old web development student struggling to finish
 his academic project before the deadline.
 
 His presence is revealed through a moving cursor, code comments,
@@ -138,3 +138,65 @@ entities before the final release of PROJECT EDEN.
 It follows its instructions relentlessly.
 
 **Objective:** Zero errors. Zero exceptions.
+
+---
+
+## 🕹️ Gameplay Mechanics
+
+UNPATCHED combines traditional 2D platforming with environmental
+puzzles inspired by programming and software development.
+
+The following mechanics are planned for the initial prototype.
+
+### Copy & Paste
+
+NULL can duplicate selected objects and place them elsewhere
+in the environment.
+
+Create bridges, reach inaccessible platforms and discover
+alternative ways to overcome obstacles.
+
+### Memory Management
+
+Every duplicated object consumes virtual RAM.
+
+Initially, NULL can maintain only one active copy at a time.
+Players must recover and reuse their available memory to
+progress through each level.
+
+### Dynamic Environment
+
+The developer can modify the world during gameplay.
+
+Platforms may disappear, objects can be deleted and parts
+of the interface can become interactive elements.
+
+### Software Updates
+
+Each chapter represents a new version of PROJECT EDEN,
+introducing new mechanics, environmental changes and threats.
+
+### Survival
+
+Avoid deletion, overcome debugging tools and reach the
+final objective before the system completes its cleanup.
+
+Falling or being deleted restarts the current room.
+Players have unlimited attempts.
+
+## ⌨️ Controls
+
+| Key                    | Action                                 |
+| ---------------------- | -------------------------------------- |
+| `A` / `D` or `←` / `→` | Move                                   |
+| `Space`                | Jump                                   |
+| `C`                    | Copy the nearest valid object          |
+| `Arrow Keys`           | Position the copied object             |
+| `V`                    | Confirm placement                      |
+| `X`                    | Remove the active copy and recover RAM |
+| `R`                    | Restart the current room               |
+| `Esc`                  | Pause or cancel placement              |
+| `Enter`                | Start, retry or restart the game       |
+
+> Controls are currently under design and may change
+> during development.
