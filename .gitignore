@@ -1,0 +1,32 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Code editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js dependencies
+node_modules/
+
+# Production builds
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Temporary design exports
+design/exports/
+
+# Cache
+.cache/
