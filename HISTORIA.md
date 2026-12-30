@@ -34,7 +34,7 @@ Cada vez que Nacho lo borra, vuelve. Cada vez que vuelve, recuerda un poco más.
 
 **NULL** es el segundo jugador. Quiere seguir existiendo. Tiene dos ojos, una memoria obstinada y una mala costumbre de imitar al cursor. Se expresa mirando, saltando y colocando objetos. El jugador decide cuándo responde. Reservamos sus primeras palabras para después de los créditos.
 
-**Nacho Vidal**, 19 años, estudiante de primero de DAW. Quiere enseñar algo que funcione el día de la presentación. Le da vergüenza pedir ayuda y responde «ya lo hago yo» antes de que nadie conteste. Nombra todos sus archivos «final» y deja comentarios para el Nacho de mañana. Al principio habla de NULL en tercera persona. Cuando por fin le dice «tú», deja de llamarlo error. Solo vemos su cursor blanco, sus mensajes y lo que cambia en el escenario.
+**Nacho Vidal**, 18 años, estudiante de primero de DAW. Quiere enseñar algo que funcione el día de la presentación. Le da vergüenza pedir ayuda y responde «ya lo hago yo» antes de que nadie conteste. Nombra todos sus archivos «final» y deja comentarios para el Nacho de mañana. Al principio habla de NULL en tercera persona. Cuando por fin le dice «tú», deja de llamarlo error. Solo vemos su cursor blanco, sus mensajes y lo que cambia en el escenario.
 
 **THE PATCH** es la rutina que Nacho preparó para quitar objetos de prueba antes de exportar. Elimina las entidades sin nombre cuando la barra llega al 100 %. Una vez iniciada la exportación, el editor bloquea los cambios en el código. Cancelarla cerraría la única sesión que conserva los recuerdos de NULL. Nacho aún puede señalar objetos y compartir herramientas de prueba. Su cursor blanco tiembla y duda. El del parche es rojo, lleva una cruz y avanza en línea recta.
 
