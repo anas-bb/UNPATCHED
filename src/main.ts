@@ -1,4 +1,5 @@
 import Phaser from "phaser";
+import GameScene from "./scenes/GameScene";
 import "./styles/main.css";
 
 const gameName: string = "UNPATCHED";
@@ -18,6 +19,8 @@ const config: Phaser.Types.Core.GameConfig = {
     banner: isDevelopment,
 
     pixelArt: true,
+
+    scene: [GameScene],
 
     scale: {
         mode: Phaser.Scale.FIT,
