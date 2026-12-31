@@ -1,0 +1,42 @@
+{
+  "name": "unpatched",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A 2D puzzle-platformer where you play as a self-aware bug fighting to survive the next software update.",
+  "keywords": [
+    "game",
+    "2d",
+    "puzzle",
+    "platformer",
+    "typescript",
+    "phaser",
+    "vite",
+    "indie-game",
+    "unpatched",
+    "napcom"
+  ],
+  "homepage": "https://github.com/anas-bb/UNPATCHED#readme",
+  "bugs": {
+    "url": "https://github.com/anas-bb/UNPATCHED/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anas-bb/UNPATCHED.git"
+  },
+  "license": "UNLICENSED",
+  "author": "Anas Baazzy Benbya",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
